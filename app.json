@@ -26,5 +26,12 @@
   "mod_url": "https://www.mediafire.com/file/r54dldtj0js6bhv/reallife_mod.zip/file",
   "mod_version": "1.1",
   "mod_size": 0,
-  "mod_sentinel": "SAMP/reallife.ide"
+  "mod_sentinel": "SAMP/reallife.ide",
+  "ios_data_url": "https://www.mediafire.com/file/YOUR_IOS_FILE_ID/ios_data.zip/file",
+  "ios_data_version": "1",
+  "ios_data_size": 0,
+  "ios_mod_url": "",
+  "ios_mod_version": "1",
+  "ios_server_host": "192.168.100.210",
+  "ios_server_port": 7777
 }
